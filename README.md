@@ -1,10 +1,8 @@
-# manufacturing-prd-en
+# en.prd.manufacture
 
 **Lightweight PRD template for manufacturing** in English, with a fully worked example. It covers the problem, affected plant or process, users (operators, supervision, quality), production metrics (scrap, OEE, times) and risks.
 
 By [Consuelo Oyarvide Durán](https://linkedin.com/in/oyarvideconsuelo) · Product Management · Agile · Data · UX · Manufacturing & Tech.
-
-*English version of `prd-manufactura-es`.*
 
 | File | What it is |
 |---|---|
@@ -17,8 +15,8 @@ By [Consuelo Oyarvide Durán](https://linkedin.com/in/oyarvideconsuelo) · Produ
 3. Run the [PRD checklist](https://github.com/OyarvideConsueloScript/product-checklists-en/blob/main/prd.md) before sharing.
 
 ## Related
-- [product-checklists-en](https://github.com/OyarvideConsueloScript/product-checklists-en): deliverable checklists.
-- [plant-ux-discovery-en](https://github.com/OyarvideConsueloScript/plant-ux-discovery-en): interviews and maps to reach a PRD with evidence.
+- [en.checklist.deliverables.pm](https://github.com/OyarvideConsueloScript/en.checklist.deliverables.pm): deliverable checklists.
+- [en.ux.discovery.manufacture](https://github.com/OyarvideConsueloScript/en.ux.discovery.manufacture): interviews and maps to reach a PRD with evidence.
 
 ## Disclaimer
 The company, people and numbers in the example are invented and for teaching purposes only.
